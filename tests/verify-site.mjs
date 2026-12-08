@@ -14,12 +14,15 @@ assert.match(html, /Sunday, January 24, 2027/);
 assert.match(html, /datetime="2027-01-24"/);
 assert.match(html, /Historic Elks Lodge Ballroom/);
 assert.match(html, /Longmont, Colorado/);
-assert.match(html, /Bell time will be announced/);
-assert.match(html, /Ticket information will be announced/);
+assert.match(html, /Doors 5:00 PM\. Bell 6:15 PM\./);
+assert.match(html, /306 Coffman St/);
+assert.match(html, /VIP ringside \$35/);
+assert.match(html, /General admission \$20/);
+assert.match(html, /href="https:\/\/tickets\.locopro\.pw\/"/);
 assert.match(html, /class="event-logo"/);
 assert.match(html, /src="webimages\/branding\/consequences-on-coffman-st\.svg"/);
 assert.doesNotMatch(html, /class="street-sign"/);
-assert.doesNotMatch(html, /Last Stand|August 30, 2026|tickets\.locopro\.pw/i);
+assert.doesNotMatch(html, /Last Stand|August 30, 2026|BLACKFRIDAY/i);
 
 const carouselOrder = ['Carter Cash', 'Zeak Gallent', 'Nicky Hyde', 'Adam Starling'];
 const slides = [...html.matchAll(/<figure\b[^>]*\bdata-person="([^"]+)"[^>]*>/g)];
@@ -44,4 +47,4 @@ for (const ref of localRefs) {
   await access(path.join(root, target), constants.R_OK);
 }
 
-console.log(`Verified title, unknown-field boundaries, CNAME, Cash > Gallent > Hyde > Starling carousel order, and ${localRefs.length} local asset references.`);
+console.log(`Verified title, event details, CNAME, Cash > Gallent > Hyde > Starling carousel order, and ${localRefs.length} local asset references.`);

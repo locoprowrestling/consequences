@@ -11,8 +11,9 @@ Street**.
 ## Current content boundary
 
 The event title, Sunday, January 24, 2027 date, and Historic Elks Lodge
-Ballroom venue in Longmont, Colorado are confirmed. Bell time, card, and ticket
-URL remain explicitly unannounced. Update the site only from confirmed event
+Ballroom venue (306 Coffman St, Longmont, CO 80501) are confirmed, as are doors
+5:00 PM, bell 6:15 PM, VIP ringside $35, GA $20, and tickets at
+`https://tickets.locopro.pw/`. The card remains unannounced. Update the site only from confirmed event
 information. Do not infer details from earlier Coffman Street events.
 
 ## Local preview
@@ -29,6 +30,26 @@ The transparent event logo is available in two formats:
 
 - `webimages/branding/consequences-on-coffman-st.svg` is the resolution-independent master. All lettering is stored as vector paths, so it has no external font dependency.
 - `webimages/branding/consequences-on-coffman-st.png` is a 1600 × 800 transparent RGBA render for tools that do not accept SVG.
+
+## Posters
+
+Print posters are 11x17 HTML pages in `posters/`, rendered at 3300 x 5100 by
+`node posters/export-poster.mjs` (no flag), `--qr` (adds the tickets QR), or
+`--sponsors` (QR plus the footer sponsor strip). Each mode writes its own PNG and
+`verification*.json`; earlier versions are kept, not overwritten.
+
+The sponsor version (`posters/consequences-poster-qr-sponsors.html`) carries
+BookTix, Longmont Elks Lodge No. 1055 and Find Some Wrestling on a cream strip
+between the venue line and the photo credit. Logos and their sources are in
+`webimages/sponsors/` (`SOURCES.md`). The exporter checks that every logo loads,
+that the strip does not overflow, and that nothing overlaps the venue, QR,
+credit or URL.
+
+BookTix takes a 1100 x 1700 downscale (`webimages/booktix/`); social feed
+(1080 x 1350) and story (1080 x 1920) pads and draft copy are in
+`posters/social/`. Since 2026-11-08 the BookTix event shows the three-sponsor
+version, uploaded from
+`webimages/booktix/consequences-booktix-poster-sponsors3-1100x1700.jpg`.
 
 ## Event photography
 
@@ -58,8 +79,7 @@ suspend rotation; manual photo selection pauses it.
 Reduced-motion preferences start paused and remove crossfades. Without
 JavaScript the first photo remains visible and inactive controls stay hidden.
 
-The calendar download saves January 24 as an all-day reminder because bell time
-is not yet confirmed. The reusable logo files are unchanged.
+The calendar download starts at doors, 5:00 PM America/Denver on January 24. The reusable logo files are unchanged.
 
 ## Verification
 

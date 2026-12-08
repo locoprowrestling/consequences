@@ -5,11 +5,10 @@ CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:consequences-20270124@locopro.pw
 DTSTAMP:20260923T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART:20270125T000000Z
 SUMMARY:Consequences on Coffman Street
-LOCATION:Historic Elks Lodge Ballroom\, Longmont\, Colorado
-DESCRIPTION:Live LoCo Pro Wrestling. Bell time and tickets to be announced.
+LOCATION:Historic Elks Lodge Ballroom\, 306 Coffman St\, Longmont\, CO 80501
+DESCRIPTION:Live LoCo Pro Wrestling. Doors 5:00 PM. Bell 6:15 PM. VIP ringside $35\, General Admission $20. Tickets: https://tickets.locopro.pw/
 URL:https://consequences.locopro.pw/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
