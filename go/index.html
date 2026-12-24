@@ -22,9 +22,17 @@
     <a class="primary" href="https://tickets.locopro.pw/">Get tickets
       <small>Sunday, January 24. Historic Elks Lodge Ballroom, Longmont.</small>
     </a>
-    <a href="https://www.patreon.com/LoCoProWrestling/posts/two-men-in-room-178640854">Two Men in the Room: Part One
+    <a id="episode" href="https://www.patreon.com/LoCoProWrestling/posts/two-men-in-room-178640854"><span>Two Men in the Room: Part One</span>
       <small>On Patreon, Inner Circle and above.</small>
     </a>
   </main>
+  <script>
+    // Part Two publishes on Patreon Dec 25, 2026 at 10:00 AM MST; switch two minutes later.
+    if (Date.now() >= Date.parse('2026-12-25T17:02:00Z')) {
+      var a = document.getElementById('episode');
+      a.href = 'https://www.patreon.com/LoCoProWrestling/posts/two-men-in-room-179267221';
+      a.querySelector('span').textContent = 'Two Men in the Room: Part Two';
+    }
+  </script>
 </body>
 </html>
